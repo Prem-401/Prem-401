@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Prem 👋
 
-<!--
-**Prem-401/Prem-401** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an IT student at the University of West London. I enjoy learning new technologies and building small projects to improve my programming skills.
 
-Here are some ideas to get you started:
+## 👨‍💻 About Me
+- 🎓 BSc Information Technology student
+- 💻 Interested in Machine Learning, Cybersecurity, and Android Development
+- 📱 Learning Android development using Java
+- 🗄️ Learning SQL and databases
+- 🤖 Currently exploring Machine Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+Some of the projects I have worked on:
+- Pizza Ordering App
+- Login and Register App
+- Java Programming Practice Projects
+- Machine Learning learning projects
+
+## 🛠️ Skills
+- Java
+- Python
+- SQL / MySQL
+- Android Studio
+- Basic Machine Learning
+
+## 📚 Currently Learning
+- Machine Learning
+- Cyber Threat Predictive Analytics
+- Database Development
+- AI/ML tools and frameworks
+
+## 📫 Contact
+- GitHub: https://github.com/Prem-401
+
+Thanks for visiting my profile!
